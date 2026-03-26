@@ -1,0 +1,114 @@
+
+      TIME COMPLEXITY NOTES
+---------------------------------------
+
+1. What is Time Complexity?
+--------------------------------
+Time Complexity means how much time an algorithm takes 
+to run as the input size (n) increases.
+
+It does NOT measure actual time (seconds),
+it measures the number of operations.
+
+
+2. Why Time Complexity is Important?
+--------------------------------
+- Helps compare algorithms
+- Helps choose efficient solution
+- Important for large input sizes
+
+
+3. Asymptotic Notation
+--------------------------------
+Used to express time complexity.
+
+Main types:
+- Big-O (O)     -> Worst Case
+- Omega (Ω)     -> Best Case
+- Theta (Θ)     -> Average Case
+
+
+4. Common Time Complexities
+--------------------------------
+O(1)      -> Constant Time
+O(log n)  -> Logarithmic Time
+O(n)      -> Linear Time
+O(n log n)-> Linearithmic Time
+O(n^2)    -> Quadratic Time
+O(2^n)    -> Exponential Time
+
+
+5. Examples
+--------------------------------
+
+O(1) Example:
+-------------
+int x = arr[0];
+
+O(n) Example:
+-------------
+for(int i=0; i<n; i++) 
+{
+    cout << i;
+}
+
+O(n^2) Example:
+---------------
+for(int i = 0; i<n; i++) 
+{
+    for(int j = 0; j<n; j++) 
+    {
+        cout << i << j;
+    }
+}
+
+O(log n) Example:
+-----------------
+for(int i = 1; i < n; i *= 2) {
+    cout << i;
+}
+
+
+6. Rules to Calculate Time Complexity
+--------------------------------
+
+1. Always consider worst case (Big-O)
+
+2. Ignore constants
+   Example:
+   O(2n) -> O(n)
+
+3. Ignore lower order terms
+   Example:
+   O(n^2 + n) -> O(n^2)
+
+4. Different loops:
+   - Nested loop  -> multiply
+   - Separate loops -> add
+
+Example:
+--------
+for(int i=0;i<n;i++) {}        -> O(n)
+for(int i=0;i<n;i++) {}
+for(int i=0;i<n;i++) {}        -> O(n + n) = O(n)
+
+
+7. Best, Worst, Average Case
+--------------------------------
+Best Case    -> Minimum time
+Worst Case   -> Maximum time
+Average Case -> Expected time
+
+
+8. Space Complexity (Short Idea)
+--------------------------------
+Measures memory used by algorithm.
+
+Example:
+- O(1) -> fixed memory
+- O(n) -> depends on input size
+
+
+===============================
+        END OF NOTES
+===============================
